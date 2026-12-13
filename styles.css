@@ -1,0 +1,28 @@
+body {
+   background-color: #deb3ff;
+   font-family: "Book Antiqua", serif;
+   font-size: 14px;
+   padding: 10px;
+   border: 3px solid #7400cc;
+ }
+
+#header {
+    background-color:  #c880ff;
+    color: #990000;
+    font-size: 18px;
+    font-weight: bold;
+    font-align: left;
+    
+p {
+  margin: 15px;
+  font-size: 14px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+p:hover{
+  opacity: 1;
+  color:#990000;
+}
+
+
