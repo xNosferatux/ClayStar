@@ -5,31 +5,61 @@ body {
    padding: 10px;
    border: 3px solid #7400cc;
  }
-
+/* main header */
 #header {
     background-color:  #c880ff;
     color: #990000;
     font-size: 18px;
     font-weight: bold;
-    font-align: left;
+    text-align: left;
+    display: flex;
+   justify-content: space-betweeen;
+   align-items: flex-start;
+   padding: 10px;
+   gap: 15px;
 }  
+
+/*Header txt */
+.header-text {
+   flex: 1;
+}
+
+/* Image Setup */
+.top-right{
+   width: 150px;
+   max-width: 40%;
+   height: auto;
+   flex-shrink: 0;
+}
+
+/*Paragraph settings */
 p {
   margin: 15px;
   font-size: 14px;
+  color: #302040;
   opacity: 0.8;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.3s ease,
+              color 0.3s ease;
 }
 
+/* paragrah effect */
 p:hover{
   opacity: 1;
   color:#990000;
 }
-<img src="cbird5.jpg" class="top-right">
-   .top-right {
-      width: 150px;
-      height: auto;
-      position: absolute;
-      top: 10px;
-      right: 10px
-   }
+
+/* headings C*/
+h1, h2, h3, h4, h5 {
+   color: #9900000;
+}
+/* hyperlink setup */
+A{
+   color: #7400cc;
+   font-weight: bold;
+}
+
+/* hyperlink effect */
+a:hover {
+   color: #990000;
+}
 
